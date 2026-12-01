@@ -3,8 +3,8 @@
   "zone": "684504",
   "area": "La Mancha toledana",
   "municipality": "Yepes",
-  "checkedAt": "2026-11-30T15:58:13.105266+00:00",
-  "lastSuccessAt": "2026-11-30T15:58:13.105266+00:00",
+  "checkedAt": "2026-12-01T06:45:45.067761+00:00",
+  "lastSuccessAt": "2026-12-01T06:45:45.067761+00:00",
   "status": "ok",
   "source": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
   "alerts": [
@@ -18,6 +18,19 @@
       "probability": "40%-70%",
       "onset": "2026-12-01T00:00:00+01:00",
       "expires": "2026-12-01T09:59:59+01:00",
+      "zone": "684504",
+      "area": "La Mancha toledana"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261130175856.684504NINI02091796061536",
+      "sent": "2026-11-30T17:58:56-00:00",
+      "level": "amarillo",
+      "headline": "Aviso de nieblas de nivel amarillo. La Mancha toledana",
+      "description": "Visibilidad: 200 m.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "probability": "40%-70%",
+      "onset": "2026-12-02T00:00:00+01:00",
+      "expires": "2026-12-02T09:59:59+01:00",
       "zone": "684504",
       "area": "La Mancha toledana"
     }
