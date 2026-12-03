@@ -1,27 +1,27 @@
 {
   "source": "https://www.yepes.es/",
-  "checkedAt": "2026-12-02T03:07:50.198Z",
-  "updatedAt": "2026-11-26T17:07:06.660Z",
+  "checkedAt": "2026-12-03T02:42:52.409Z",
+  "updatedAt": "2026-12-03T02:42:52.409Z",
   "items": [
+    {
+      "title": "INVITACIÓN A LOS ACTOS EN CONMEMORACIÓN DEL DÍA DE LA CONSTITUCIÓN",
+      "url": "https://www.yepes.es/noticias/noticia/invitacion-a-los-actos-en-conmemoracion-del-dia-de-la-constitucion-1",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "title": "TALLER DE MANUALIDADES DE NAVIDAD",
+      "url": "https://www.yepes.es/noticias/noticia/taller-de-manualidades-de-navidad",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "title": "GRAN ENCENDIDO NAVIDEÑO",
+      "url": "https://www.yepes.es/noticias/noticia/gran-encendido-navideno-1",
+      "publishedDate": "2026-11-30"
+    },
     {
       "title": "TRADICIONAL RUTA DE BELENES 2026",
       "url": "https://www.yepes.es/noticias/noticia/tradicional-ruta-de-belenes-2026",
       "publishedDate": "2026-11-26"
-    },
-    {
-      "title": "VII CARRERA POPULAR “YEPES NAVIRÚN”",
-      "url": "https://www.yepes.es/noticias/noticia/vii-carrera-popular-yepes-navirun",
-      "publishedDate": "2026-11-25"
-    },
-    {
-      "title": "V MERCADO NAVIDEÑO DE YEPES",
-      "url": "https://www.yepes.es/noticias/noticia/v-mercado-navideno-de-yepes",
-      "publishedDate": "2026-11-25"
-    },
-    {
-      "title": "TORNEO DE MUS DE NAVIDAD",
-      "url": "https://www.yepes.es/noticias/noticia/torneo-de-mus-de-navidad",
-      "publishedDate": "2026-11-25"
     }
   ]
 }
