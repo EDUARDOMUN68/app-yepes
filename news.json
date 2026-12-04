@@ -1,8 +1,13 @@
 {
   "source": "https://www.yepes.es/",
-  "checkedAt": "2026-12-03T02:42:52.409Z",
-  "updatedAt": "2026-12-03T02:42:52.409Z",
+  "checkedAt": "2026-12-04T04:35:37.451Z",
+  "updatedAt": "2026-12-04T04:35:37.451Z",
   "items": [
+    {
+      "title": "LECTURA DRAMATIZADA: “LA SOLEDAD SONORA”",
+      "url": "https://www.yepes.es/noticias/noticia/lectura-dramatizada-la-soledad-sonora",
+      "publishedDate": "2026-12-03"
+    },
     {
       "title": "INVITACIÓN A LOS ACTOS EN CONMEMORACIÓN DEL DÍA DE LA CONSTITUCIÓN",
       "url": "https://www.yepes.es/noticias/noticia/invitacion-a-los-actos-en-conmemoracion-del-dia-de-la-constitucion-1",
@@ -17,11 +22,6 @@
       "title": "GRAN ENCENDIDO NAVIDEÑO",
       "url": "https://www.yepes.es/noticias/noticia/gran-encendido-navideno-1",
       "publishedDate": "2026-11-30"
-    },
-    {
-      "title": "TRADICIONAL RUTA DE BELENES 2026",
-      "url": "https://www.yepes.es/noticias/noticia/tradicional-ruta-de-belenes-2026",
-      "publishedDate": "2026-11-26"
     }
   ]
 }
