@@ -1,8 +1,13 @@
 {
   "source": "https://www.yepes.es/",
-  "checkedAt": "2026-12-11T07:41:18.164Z",
-  "updatedAt": "2026-12-04T04:35:37.451Z",
+  "checkedAt": "2026-12-12T02:38:26.496Z",
+  "updatedAt": "2026-12-12T02:38:26.496Z",
   "items": [
+    {
+      "title": "GRAN GALA DE FIN DE AÑO 2027",
+      "url": "https://www.yepes.es/noticias/noticia/gran-gala-de-fin-de-ano-2027",
+      "publishedDate": "2026-12-11"
+    },
     {
       "title": "LECTURA DRAMATIZADA: “LA SOLEDAD SONORA”",
       "url": "https://www.yepes.es/noticias/noticia/lectura-dramatizada-la-soledad-sonora",
@@ -17,11 +22,6 @@
       "title": "TALLER DE MANUALIDADES DE NAVIDAD",
       "url": "https://www.yepes.es/noticias/noticia/taller-de-manualidades-de-navidad",
       "publishedDate": "2026-12-01"
-    },
-    {
-      "title": "GRAN ENCENDIDO NAVIDEÑO",
-      "url": "https://www.yepes.es/noticias/noticia/gran-encendido-navideno-1",
-      "publishedDate": "2026-11-30"
     }
   ]
 }
