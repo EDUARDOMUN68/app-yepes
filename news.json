@@ -1,8 +1,18 @@
 {
   "source": "https://www.yepes.es/",
-  "checkedAt": "2026-12-14T19:42:48.520Z",
-  "updatedAt": "2026-12-12T02:38:26.496Z",
+  "checkedAt": "2026-12-15T15:29:47.363Z",
+  "updatedAt": "2026-12-15T15:29:47.363Z",
   "items": [
+    {
+      "title": "FESTIVAL DE NAVIDAD A CARGO DE LA ESCUELA DE DANZA DANZARTE+",
+      "url": "https://www.yepes.es/noticias/noticia/festival-de-navidad-a-cargo-de-la-escuela-de-danza-danzarte",
+      "publishedDate": "2026-12-14"
+    },
+    {
+      "title": "GRAN CONCIERTO DE NAVIDAD DE LA BANDA DE MÚSICA MUNICIPAL DE YEPES",
+      "url": "https://www.yepes.es/noticias/noticia/gran-concierto-de-navidad-de-la-banda-de-musica-municipal-de-yepes",
+      "publishedDate": "2026-12-14"
+    },
     {
       "title": "GRAN GALA DE FIN DE AÑO 2027",
       "url": "https://www.yepes.es/noticias/noticia/gran-gala-de-fin-de-ano-2027",
@@ -12,16 +22,6 @@
       "title": "LECTURA DRAMATIZADA: “LA SOLEDAD SONORA”",
       "url": "https://www.yepes.es/noticias/noticia/lectura-dramatizada-la-soledad-sonora",
       "publishedDate": "2026-12-03"
-    },
-    {
-      "title": "INVITACIÓN A LOS ACTOS EN CONMEMORACIÓN DEL DÍA DE LA CONSTITUCIÓN",
-      "url": "https://www.yepes.es/noticias/noticia/invitacion-a-los-actos-en-conmemoracion-del-dia-de-la-constitucion-1",
-      "publishedDate": "2026-12-01"
-    },
-    {
-      "title": "TALLER DE MANUALIDADES DE NAVIDAD",
-      "url": "https://www.yepes.es/noticias/noticia/taller-de-manualidades-de-navidad",
-      "publishedDate": "2026-12-01"
     }
   ]
 }
