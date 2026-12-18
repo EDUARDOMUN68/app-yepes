@@ -3,14 +3,14 @@
   "zone": "684504",
   "area": "La Mancha toledana",
   "municipality": "Yepes",
-  "checkedAt": "2026-12-18T08:52:48.838181+00:00",
-  "lastSuccessAt": "2026-12-18T08:52:48.838181+00:00",
+  "checkedAt": "2026-12-18T15:43:02.169280+00:00",
+  "lastSuccessAt": "2026-12-18T15:43:02.169280+00:00",
   "status": "ok",
   "source": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
   "alerts": [
     {
-      "id": "2.49.0.0.724.0.ES.20261217103326.684504VIRM19191797503606",
-      "sent": "2026-12-17T10:33:26-00:00",
+      "id": "2.49.0.0.724.0.ES.20261218091026.684504VIRM19191797585026",
+      "sent": "2026-12-18T09:10:26-00:00",
       "level": "amarillo",
       "headline": "Aviso de vientos de nivel amarillo. La Mancha toledana",
       "description": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
