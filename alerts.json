@@ -3,8 +3,8 @@
   "zone": "684504",
   "area": "La Mancha toledana",
   "municipality": "Yepes",
-  "checkedAt": "2027-01-01T23:57:42.930417+00:00",
-  "lastSuccessAt": "2027-01-01T23:57:42.930417+00:00",
+  "checkedAt": "2027-01-02T05:56:39.050539+00:00",
+  "lastSuccessAt": "2027-01-02T05:56:39.050539+00:00",
   "status": "ok",
   "source": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
   "alerts": []
